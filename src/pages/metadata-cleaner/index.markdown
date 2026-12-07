@@ -1,4 +1,4 @@
-**Metadata Cleaner**
+**Photo Meta Clean**
 
 Strip sensitive photo metadata before you share — GPS, device IDs, software tags, and more. Originals stay untouched.
 

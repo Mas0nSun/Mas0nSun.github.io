@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-This privacy policy applies to the Metadata Cleaner app (hereby referred to as "Application") for iPhone (and iPad where offered) that was created by Mason Sun (hereby referred to as "Service Provider") as a Free / paid product (pricing may vary by storefront). This service is intended for use "AS IS".
+This privacy policy applies to the Photo Meta Clean app (hereby referred to as "Application") for iPhone (and iPad where offered) that was created by Mason Sun (hereby referred to as "Service Provider") as a Free / paid product (pricing may vary by storefront). This service is intended for use "AS IS".
 
 **What information does the Application obtain and how is it used?**
 
@@ -54,4 +54,4 @@ If you have any questions regarding privacy while using the Application, please 
 
 * * *
 
-This privacy policy page was adapted for Metadata Cleaner from the Service Provider’s standard App Store privacy template.
+This privacy policy page was adapted for Photo Meta Clean from the Service Provider’s standard App Store privacy template.

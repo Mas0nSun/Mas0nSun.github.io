@@ -1,6 +1,6 @@
 **Terms & Conditions**
 
-These terms and conditions apply to the Metadata Cleaner app (hereby referred to as "Application") for iPhone (and iPad where offered) that was created by Mason Sun (hereby referred to as "Service Provider") as a Free / paid product (pricing may vary by storefront).
+These terms and conditions apply to the Photo Meta Clean app (hereby referred to as "Application") for iPhone (and iPad where offered) that was created by Mason Sun (hereby referred to as "Service Provider") as a Free / paid product (pricing may vary by storefront).
 
 Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.
 
@@ -26,4 +26,4 @@ If you have any questions or suggestions about the Terms and Conditions, please 
 
 * * *
 
-These Terms and Conditions were adapted for Metadata Cleaner from the Service Provider’s standard App Store template.
+These Terms and Conditions were adapted for Photo Meta Clean from the Service Provider’s standard App Store template.
